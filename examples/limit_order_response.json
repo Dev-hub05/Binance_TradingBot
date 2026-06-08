@@ -1,0 +1,23 @@
+{
+  "orderId": 482910495,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "clientOrderId": "android_9a3b8d91f2c4_2",
+  "price": "70000.00",
+  "avgPrice": "0.00",
+  "origQty": "0.005",
+  "executedQty": "0.000",
+  "cumQty": "0.000",
+  "cumQuote": "0.00000",
+  "timeInForce": "GTC",
+  "type": "LIMIT",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "SELL",
+  "positionSide": "BOTH",
+  "stopPrice": "0.00",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "LIMIT",
+  "updateTime": 1780905159000
+}

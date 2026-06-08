@@ -1,0 +1,23 @@
+{
+  "orderId": 482910482,
+  "symbol": "BTCUSDT",
+  "status": "FILLED",
+  "clientOrderId": "android_9a3b8d91f2c4_1",
+  "price": "0.00",
+  "avgPrice": "69120.50",
+  "origQty": "0.001",
+  "executedQty": "0.001",
+  "cumQty": "0.001",
+  "cumQuote": "69.12050",
+  "timeInForce": "GTC",
+  "type": "MARKET",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "BUY",
+  "positionSide": "BOTH",
+  "stopPrice": "0.00",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "MARKET",
+  "updateTime": 1780905067000
+}
